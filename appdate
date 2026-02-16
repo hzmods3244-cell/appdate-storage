@@ -1,0 +1,22 @@
+BYASSX LAUNCHER (LEGIT)
+
+1) Compile:
+   - Clique duas vezes em build.bat
+   OU
+   - dotnet build -c Release
+
+2) Distribuicao / Execucao:
+   - Coloque o appdate.exe NA MESMA PASTA do BypassXLoader.exe
+
+   Ex:
+   bin\Release\net8.0-windows\
+     BypassXLoader.exe
+     appdate.exe
+
+3) Uso:
+   - Abra BypassXLoader.exe
+   - Digite sua key
+   - Se validado no KeyAuth, o launcher abre appdate.exe e fecha.
+
+Observacao:
+- KeyAuth.cs foi ajustado para usar Ed25519.Verify (compatibilidade com Chaos.NaCl.Standard).
